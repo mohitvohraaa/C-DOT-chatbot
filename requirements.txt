@@ -1,0 +1,36 @@
+# Core FastAPI and web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# LangChain and related packages
+langchain==0.1.0
+langchain-openai==0.0.5
+langchain-core==0.1.10
+langchain_community==0.0.10
+langchain-groq==0.0.3
+langchain-chroma==0.0.6
+langchain-text-splitters==0.0.1
+
+# Document processing
+docx2txt==0.8
+pypdf==3.17.4
+unstructured==0.11.8
+
+# Vector database and embeddings
+chromadb==0.4.18
+sentence-transformers==2.2.2
+
+# Hugging Face
+transformers==4.36.2
+torch==2.1.2
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Pydantic for data validation
+pydantic==2.5.0
+
+# Additional utilities
+numpy==1.24.3
+pandas==2.0.3
